@@ -1,6 +1,6 @@
 Welcome to the ispcfg3 wiki!
 
-To install this module, add a folder to your WHMCS install under modules/servers/ called isp3cfg and copy the isp3cfg.php to this folder.
+To install this module, add a folder to your WHMCS install under modules/servers/ called ispcfg3 and copy the ispcfg3.php to this folder.
 
 The log in to your ISPConfig Hosting Control Panel server and add a Remote User under System, Remote Users.
 Click Add new User and choose a username and password and tick all the options available on that page and click Save.
