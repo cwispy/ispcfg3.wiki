@@ -1,6 +1,9 @@
 Welcome to the ispcfg3 wiki!
 
+ If you find this module useful, you are welcome to make a donation.
+
 !https://www.paypalobjects.com/en_AU/i/btn/btn_donateCC_LG.gif!:https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=WH89FTAZ3RB7N
+
 
 To install this module, add a folder to your WHMCS install under modules/servers/ called ispcfg3 and copy the ispcfg3.php to this folder.
 
