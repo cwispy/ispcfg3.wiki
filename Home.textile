@@ -10,7 +10,7 @@ To install this module, add a folder to your WHMCS install under modules/servers
 The log in to your ISPConfig Hosting Control Panel server and add a Remote User under System, Remote Users.
 Click Add new User and choose a username and password and tick all the options available on that page and click Save.
 
-![Remote User](http://www.cwispy.com/gitimages/ispcfg3_remote_user.png)
+!http://www.cwispy.com/gitimages/ispcfg3_remote_user.png(Remote User)!
 
  If you have not created any Templates in ISPConfig, then you will also need to create at least one template before you can start using this module. I will not go into details on how to add a template, as that is covered on the ISPConfig forum, wiki and manual.
 
