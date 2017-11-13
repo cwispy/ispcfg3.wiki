@@ -25,7 +25,7 @@ Click Add new User and choose a username and password and tick all the options a
 
 [![ISPConfig DNS Template](http://www.cwispy.com/gitimages/ispcfg3_dns_template.png)](http://www.cwispy.com/gitimages/ispcfg3_dns_template.png)
 
-* Now go to your WHMCS server and go to Setup -> Products/Services -> Servers. Here you need to add your ISPConfig Server that has the web interface. 
+* Now go to your WHMCS server and go to Setup -> Products/Services -> Servers. Here you only need to add your ISPConfig Server that has the web interface installed. You no longer need to add multiple servers for multi-server setups.
   * Click on Add new server and fill out the Name, Hostname and IP Address. Make sure that these are exactly the same as those you have in ISPConfig on the System page. 
   * If you are going to be using the DNS automatic provisioning, add the Primary and Secondary Nameserver details. 
   * At the bottom of the page, select  "ISPConfig Integration Module" as the Type and fill in the username and password that you configured in step 1. If you are using SSL on your ISPConfig server interface, check the Secure box and if you are using a different port to the default 8080, check the Port Override option and enter the port number you are using. Click the Test Connection button, and you should see Successful in green. If not, check your settings and try again.
