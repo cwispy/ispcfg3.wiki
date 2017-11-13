@@ -49,4 +49,7 @@ Service added by clicking Create.
 
 Service terminated by clicking Terminate.
 [![Service Added](http://www.cwispy.com/gitimages/whmcs_service_terminated.png)](http://www.cwispy.com/gitimages/whmcs_service_terminated.png)
+
+For discussion and issues with this module, visit our [HowToForge discusion thread](https://www.howtoforge.com/community/threads/new-ispconfig-module-for-whmcs.67824/)
+
 Enjoy
