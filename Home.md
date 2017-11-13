@@ -7,7 +7,7 @@ Welcome to the ispcfg3 wiki!
 #### Module Installation
 
 * Create a directory called ispcfg3 on your WHMCS server in the modules/servers directory eg: /var/www/whmcs/modules/server/ispcfg3
-* Download the zip file and extract the contents to the directory you just created, or from the shell change into the directory you just and use ```git clone https://github.com/cwispy/ispcfg3.git``` . to download the repository.
+* Download the zip file and extract the contents to the directory you just created, or from the shell change into the directory you just created and use ```git clone https://github.com/cwispy/ispcfg3.git``` . to download the repository.
 * Edit the file ispcfg3.php and make sure that you turn off the display_errors is set to 0 ```ini_set("display_errors", 0);```
 
 #### Module Configuration
