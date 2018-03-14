@@ -23,7 +23,7 @@ Click Add new User and choose a username and password and tick all the options a
 
 * Now go to DNS, Templates in ISPConfig and create/edit a default template. If you wish to have dns created automatically from this module, this is required. Do not forget to add the line xfer=x.x.x.x changing the ip addresses to your own dns server ip addresses.
 
-[![ISPConfig DNS Template](http://www.cwispy.com/gitimages/ispcfg3_dns_template.png)](http://www.cwispy.com/gitimages/ispcfg3_dns_template.png)
+[![ISPConfig DNS Template](http://www.cwispy.com/gitimages/ispcfg3_Dns_Template.png)](http://www.cwispy.com/gitimages/ispcfg3_Dns_Template.png)
 
 * Now go to your WHMCS server and go to Setup -> Products/Services -> Servers. Here you only need to add your ISPConfig Server that has the web interface installed. You no longer need to add multiple servers for multi-server setups.
   * Click on Add new server and fill out the Name, Hostname and IP Address. Make sure that these are exactly the same as those you have in ISPConfig on the System page. 
