@@ -21,7 +21,7 @@ Click Add new User and choose a username and password and tick all the options a
 
 [![ISPConfig Limit-Template](http://www.cwispy.com/gitimages/ispcfg3_template.png)](http://www.cwispy.com/gitimages/ispcfg3_template.png)
 
-* Now go to DNS, Templates in ISPConfig and create/edit a default template. If you wish to have dns created automatically from this module, this is required.
+* Now go to DNS, Templates in ISPConfig and create/edit a default template. If you wish to have dns created automatically from this module, this is required. Do not forget to add the line xfer=x.x.x.x changing the ip addresses to your own dns server ip addresses.
 
 [![ISPConfig DNS Template](http://www.cwispy.com/gitimages/ispcfg3_dns_template.png)](http://www.cwispy.com/gitimages/ispcfg3_dns_template.png)
 
