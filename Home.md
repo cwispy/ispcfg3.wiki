@@ -8,6 +8,7 @@ Welcome to the ispcfg3 wiki!
 
 * Create a directory called ispcfg3 on your WHMCS server in the modules/servers directory eg: /var/www/whmcs/modules/server/ispcfg3
 * Download the zip file and extract the contents to the directory you just created, or from the shell change into the directory you just created and use ```git clone https://github.com/cwispy/ispcfg3.git``` . to download the repository.
+* Copy the contents of the lang/english.php file into your whmcsroot/lang/overrides/english.php file. If you need another language, change the name and edit the translations to suit your installation.
 * Edit the file ispcfg3.php and make sure that you turn off the display_errors by setting it to 0 ```ini_set("display_errors", 0);```
 
 #### Module Configuration
